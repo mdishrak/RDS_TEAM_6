@@ -17,4 +17,17 @@ public class DatabaseTest {
             System.out.println("Database connected successfully!");
             System.out.println("----------------------------------");
 
+            while (rs.next()) {
+                System.out.println(
+                    rs.getString("course_code") + " | "
+                    + rs.getString("title") + " | "
+                    + rs.getBigDecimal("credits")
+                );
+            }
+
+        } catch (Exception e) {
+            System.out.println("Database connection failed!");
+            e.printStackTrace();
+        }
+    }
 }
