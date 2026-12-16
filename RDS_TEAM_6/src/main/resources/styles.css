@@ -1,0 +1,181 @@
+
+/* Global appearance */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f1f5f9;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+/* Application header */
+.app-header {
+    -fx-background-color: #142e50;
+    -fx-padding: 20 25 20 25;
+    -fx-spacing: 5;
+}
+
+.app-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.app-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #c7d6e8;
+}
+
+/* Main content */
+.content-area {
+    -fx-padding: 20;
+    -fx-spacing: 12;
+}
+
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142e50;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 16 9 16;
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.button:pressed {
+    -fx-background-color: #cbd5e1;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+/* Primary buttons */
+.primary-button {
+    -fx-background-color: #23466e;
+    -fx-border-color: #23466e;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover {
+    -fx-background-color: #142e50;
+}
+
+/* Delete and remove buttons */
+.danger-button {
+    -fx-text-fill: #b91c1c;
+    -fx-border-color: #fecaca;
+}
+
+.danger-button:hover {
+    -fx-background-color: #fee2e2;
+}
+
+/* Text fields */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 12 9 12;
+}
+
+.text-field:focused {
+    -fx-border-color: #23466e;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 1;
+    -fx-fixed-cell-size: 36px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e2e8f0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #142e50;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-cell {
+    -fx-padding: 8 12 8 12;
+    -fx-alignment: CENTER_LEFT;
+    -fx-text-fill: #334155;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #e2e8f0 transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #e8f0fa;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #dbeafe;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: #142e50;
+}
+
+/* Requisite management panel */
+.requisite-panel {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8;
+    -fx-padding: 16;
+    -fx-spacing: 10;
+}
+
+/* Record counts */
+.result-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+/* Course status */
+.status-active {
+    -fx-text-fill: #15803d;
+    -fx-font-weight: bold;
+}
+
+.status-inactive {
+    -fx-text-fill: #b91c1c;
+    -fx-font-weight: bold;
+}
