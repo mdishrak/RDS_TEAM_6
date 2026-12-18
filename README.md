@@ -391,5 +391,44 @@ The supplied course records are demonstration data.
 
 ---
 
+# 11. Team Contributions
+
+The project was developed collaboratively by two team members, with responsibilities divided across backend development, database integration, graphical interface development, and testing.
+
+### Member 1 — Backend and Database Development
+
+- Designed and implemented the Java domain models (`Course` and `CourseRequisite`).
+- Designed and implemented PostgreSQL database connectivity using JDBC.
+- Implemented the Data Access Object (DAO) layer for course and requisite operations.
+- Developed the service layer and business validation logic.
+- Implemented course creation, retrieval, updating, deletion, and search/filter functionality.
+- Implemented prerequisite and corequisite management.
+- Implemented circular prerequisite validation.
+- Developed and executed backend database and service tests.
+- Configured Maven dependencies and database connectivity.
+
+### Member 2 — JavaFX GUI Development
+
+- Designed and implemented the JavaFX graphical user interface.
+- Developed the course catalog display and navigation.
+- Implemented the course add, edit, and delete interface workflows.
+- Developed the prerequisite and corequisite management interface.
+- Integrated GUI actions with the backend service layer.
+- Worked on interface styling and user interaction.
+
+### Joint Responsibilities
+
+Both members participated in:
+
+- Project planning and requirement analysis.
+- Module design and implementation decisions.
+- Integration and debugging.
+- Application testing and demonstration preparation.
+- Documentation and final submission.
+
+Both members are responsible for understanding the complete application and its implementation.
+
+---
+
 **NSU RDS — Team 06**  
 **Course Catalog & Prerequisite Management System**
