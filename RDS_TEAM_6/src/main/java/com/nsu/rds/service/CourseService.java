@@ -62,10 +62,11 @@ public class CourseService {
         }
 
         if (course.getCredits() == null
-                || course.getCredits().signum() <= 0) {
-            throw new IllegalArgumentException(
-                    "Credits must be greater than zero.");
-        }
+        || course.getCredits().compareTo(new java.math.BigDecimal("0.5")) < 0
+        || course.getCredits().compareTo(new java.math.BigDecimal("12.0")) > 0) {
+    throw new IllegalArgumentException(
+            "Credits must be between 0.5 and 12.0.");
+}
 
         if (course.getDepartmentCode() == null
                 || course.getDepartmentCode().isBlank()) {
